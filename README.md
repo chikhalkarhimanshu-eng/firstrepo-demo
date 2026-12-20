@@ -1,4 +1,4 @@
 # firstrepo-demo
 this is my first git repository.
 <br>
-author-Himanshu Chikhalkar
+author-Himanshu (student)
